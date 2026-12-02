@@ -1,10 +1,229 @@
 <!DOCTYPE html>
-<html>
-  <head>
-  <title> My First Website</title>
-  </head>
-  <body>
-    <h1>Spoorthi</h1>
-    <p>My Website is live on github Pages.</p>
-  </body>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Creative Space</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1020;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    background: rgba(15, 20, 40, 0.9);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #a78bfa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle at top, #30215d, #0b1020 65%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 30px;
+    background: linear-gradient(90deg, #7c3aed, #a78bfa);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #7c3aed66;
+}
+
+section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+    color: #c4b5fd;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #171d34;
+    border: 1px solid #343b5e;
+    padding: 25px;
+    border-radius: 16px;
+    width: 210px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+}
+
+.card h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+.contact p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    background: #080c18;
+}
+
+@media(max-width: 600px) {
+    nav {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">MySpace.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Hello, Welcome to <span>My World!</span></h1>
+    <p>
+        A little space on the internet to showcase my creativity,
+        ideas, skills and journey. Explore and get to know me!
+    </p>
+    <a href="#about" class="btn">Explore More →</a>
+</div>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        Welcome to my personal website! I am passionate about
+        learning new things, exploring technology and creating
+        meaningful experiences. This is my little corner of the web.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Interests</h2>
+    <div class="skills">
+        <div class="card">
+            <h3>💻 Technology</h3>
+            <p>Exploring the world of technology.</p>
+        </div>
+        <div class="card">
+            <h3>🎨 Creativity</h3>
+            <p>Turning ideas into reality.</p>
+        </div>
+        <div class="card">
+            <h3>🚀 Learning</h3>
+            <p>Growing and learning every day.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Let's Connect!</h2>
+    <p>Thanks for visiting my website.</p>
+    <a href="mailto:your-email@example.com" class="btn">
+        Contact Me
+    </a>
+</section>
+
+<footer>
+    © 2026 MySpace. Made with ❤️
+</footer>
+
+</body>
 </html>
