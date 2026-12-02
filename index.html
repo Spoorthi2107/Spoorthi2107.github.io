@@ -1,34 +1,104 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Welcome to my Website</title>
-    <style>
-        body {
-            margin: 0;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            color: white;
-            background: linear-gradient(135deg, #0f2027, #203a70, #2c5364);
-        }
-        h1 {
-            font-size: 45px;
-        }
-        p {
-            font-size: 25px;
-            color: #7dd3fc;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spoorthi Rajeswari</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #f8fafc;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(12px);
+      padding: 3rem 2.5rem;
+      border-radius: 20px;
+      text-align: center;
+      max-width: 480px;
+      width: 100%;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+      animation: fadeUp 0.7s ease-out;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      padding: 0.3rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.4rem;
+      letter-spacing: -0.5px;
+    }
+
+    .uni {
+      color: #94a3b8;
+      font-size: 1.05rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .links {
+      display: flex;
+      gap: 0.8rem;
+      justify-content: center;
+    }
+
+    .links a {
+      text-decoration: none;
+      padding: 0.65rem 1.4rem;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+    .btn-primary:hover { background: #7dd3fc; transform: translateY(-2px); }
+
+    .btn-secondary {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #f8fafc;
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.1); transform: translateY(-2px); }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
 </head>
 <body>
-    <div>
-        <h1>Welcome to my website!</h1>
-        <p>Spoorthi Rajeswari</p>
-        <p>VIT AP University</p>
+
+  <div class="card">
+    <span class="tag">Welcome to my website!</span>
+    <h1>Spoorthi Rajeswari</h1>
+    <p class="uni">VIT-AP University</p>
+    <div class="links">
+      <a href="https://github.com" target="_blank" class="btn-primary">GitHub</a>
+      <a href="mailto:your-email@example.com" class="btn-secondary">Contact</a>
     </div>
+  </div>
+
 </body>
 </html>
-
